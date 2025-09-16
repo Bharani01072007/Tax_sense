@@ -1,0 +1,4 @@
+date,item,tax_type,tax_change_percent,price_change_per_unit
+2025-09-01,Petrol,Import Duty,10,6
+2025-09-01,Rice,GST,5,2
+2025-09-01,Clothing,VAT,8,50
