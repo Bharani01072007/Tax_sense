@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import streamlit as st
 import pandas as pd
 
@@ -35,3 +36,6 @@ if impact > 0.1 * salary:
     st.write(f"- Consider reducing {item} usage or switch to alternatives.")
 else:
     st.write(f"- Small impact, no major changes needed.")
+=======
+
+>>>>>>> 4bed9d00de169379cb4df8a77220d7b4375aafb0
